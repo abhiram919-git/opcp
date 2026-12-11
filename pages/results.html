@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Results | OPCP</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+  <div class="container">
+    <a class="navbar-brand brand" href="../index.html"><img src="../images/logo.svg" width="32" height="32" alt="" class="me-2">OPCP</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        <li class="nav-item ms-lg-2"><a class="btn btn-brand btn-sm" href="signup.html">Sign Up</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="container mt-4">
+  <h2>Search results</h2>
+  <p id="resultCount" class="text-muted"></p>
+  <form action="results.html" method="get" class="row g-2 mb-4">
+    <div class="col-md-8"><input type="text" name="q" class="form-control" placeholder="Search products..."></div>
+    <div class="col-md-2 d-grid"><button class="btn btn-brand" type="submit">Search</button></div>
+  </form>
+  <div class="row g-3">
+      <div class="col-sm-6 col-lg-4 product-item" data-name="Wireless Headphones" data-category="Audio">
+        <div class="card card-hover h-100 text-center p-3">
+          <h5 class="mt-2">Wireless Headphones</h5>
+          <p class="text-muted mb-1">Audio</p>
+          <p class="mb-1">Estimated from <strong class="text-brand">₹9,200</strong></p>
+          <p class="small mb-3">India &bull; UAE &bull; USA</p>
+          <a href="compare.html?p=Wireless%20Headphones" class="btn btn-brand mt-auto">Compare prices</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 product-item" data-name="Smartphone 5G" data-category="Mobiles">
+        <div class="card card-hover h-100 text-center p-3">
+          <h5 class="mt-2">Smartphone 5G</h5>
+          <p class="text-muted mb-1">Mobiles</p>
+          <p class="mb-1">Estimated from <strong class="text-brand">₹24,500</strong></p>
+          <p class="small mb-3">India &bull; UAE &bull; USA</p>
+          <a href="compare.html?p=Smartphone%205G" class="btn btn-brand mt-auto">Compare prices</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 product-item" data-name="Laptop 14 inch" data-category="Laptops">
+        <div class="card card-hover h-100 text-center p-3">
+          <h5 class="mt-2">Laptop 14 inch</h5>
+          <p class="text-muted mb-1">Laptops</p>
+          <p class="mb-1">Estimated from <strong class="text-brand">₹41,000</strong></p>
+          <p class="small mb-3">India &bull; UAE &bull; USA</p>
+          <a href="compare.html?p=Laptop%2014%20inch" class="btn btn-brand mt-auto">Compare prices</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 product-item" data-name="Gaming Console" data-category="Gaming">
+        <div class="card card-hover h-100 text-center p-3">
+          <h5 class="mt-2">Gaming Console</h5>
+          <p class="text-muted mb-1">Gaming</p>
+          <p class="mb-1">Estimated from <strong class="text-brand">₹32,800</strong></p>
+          <p class="small mb-3">India &bull; UAE &bull; USA</p>
+          <a href="compare.html?p=Gaming%20Console" class="btn btn-brand mt-auto">Compare prices</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 product-item" data-name="Smart Watch" data-category="Mobiles">
+        <div class="card card-hover h-100 text-center p-3">
+          <h5 class="mt-2">Smart Watch</h5>
+          <p class="text-muted mb-1">Mobiles</p>
+          <p class="mb-1">Estimated from <strong class="text-brand">₹6,900</strong></p>
+          <p class="small mb-3">India &bull; UAE &bull; USA</p>
+          <a href="compare.html?p=Smart%20Watch" class="btn btn-brand mt-auto">Compare prices</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4 product-item" data-name="Bluetooth Speaker" data-category="Audio">
+        <div class="card card-hover h-100 text-center p-3">
+          <h5 class="mt-2">Bluetooth Speaker</h5>
+          <p class="text-muted mb-1">Audio</p>
+          <p class="mb-1">Estimated from <strong class="text-brand">₹3,400</strong></p>
+          <p class="small mb-3">India &bull; UAE &bull; USA</p>
+          <a href="compare.html?p=Bluetooth%20Speaker" class="btn btn-brand mt-auto">Compare prices</a>
+        </div>
+      </div>
+  </div>
+  <div id="noResults" class="alert alert-warning d-none">No products found. Try "headphones", "laptop" or "audio".</div>
+</main>
+
+
+<footer class="site-footer py-4">
+  <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+    <div><strong>OPCP</strong> &ndash; Compare Globally. Calculate Locally.</div>
+    <div class="small">
+      <a href="categories.html">Categories</a> &middot;
+      <a href="login.html">Login</a> &middot;
+      <a href="../admin/admin.html">Admin</a>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

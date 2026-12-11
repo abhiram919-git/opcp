@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compare | OPCP</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+  <div class="container">
+    <a class="navbar-brand brand" href="../index.html"><img src="../images/logo.svg" width="32" height="32" alt="" class="me-2">OPCP</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        <li class="nav-item ms-lg-2"><a class="btn btn-brand btn-sm" href="signup.html">Sign Up</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="container mt-4">
+  <h2>Product: <span id="productName">Wireless Headphones</span></h2>
+  <p class="text-muted">Prices below are sample data for the MVP.</p>
+  <div class="row g-4">
+    <div class="col-lg-8">
+      <div class="table-responsive">
+        <table class="table table-bordered bg-white align-middle">
+          <thead class="table-light">
+            <tr><th>Store</th><th>Country</th><th>List price</th><th>Est. India cost</th><th></th></tr>
+          </thead>
+          <tbody>
+            <tr data-price="12999" data-currency="INR" data-import="no">
+              <td>Amazon</td><td>India</td><td>₹12,999</td><td class="est fw-bold"></td>
+              <td><a href="https://www.amazon.in" target="_blank" class="btn btn-sm btn-outline-secondary">Visit</a></td></tr>
+            <tr data-price="12499" data-currency="INR" data-import="no">
+              <td>Flipkart</td><td>India</td><td>₹12,499</td><td class="est fw-bold"></td>
+              <td><a href="https://www.flipkart.com" target="_blank" class="btn btn-sm btn-outline-secondary">Visit</a></td></tr>
+            <tr data-price="400" data-currency="AED" data-import="yes">
+              <td>Noon</td><td>UAE</td><td>AED 400</td><td class="est fw-bold"></td>
+              <td><a href="https://www.noon.com" target="_blank" class="btn btn-sm btn-outline-secondary">Visit</a></td></tr>
+            <tr data-price="120" data-currency="USD" data-import="yes">
+              <td>Amazon</td><td>USA</td><td>$120</td><td class="est fw-bold"></td>
+              <td><a href="https://www.amazon.com" target="_blank" class="btn btn-sm btn-outline-secondary">Visit</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small text-muted">Illustrative layout &ndash; not a customs quote. Foreign prices include estimated shipping and customs.</p>
+    </div>
+
+    <div class="col-lg-4">
+      <div class="card p-3">
+        <h5>Import cost estimate</h5>
+        <form id="calcForm" onsubmit="return false">
+          <div class="row g-2">
+            <div class="col-7"><label class="form-label small">Foreign price</label><input type="number" id="price" class="form-control" value="120" min="0"></div>
+            <div class="col-5"><label class="form-label small">Currency</label>
+              <select id="currency" class="form-select"><option>USD</option><option>AED</option><option>INR</option></select></div>
+            <div class="col-6"><label class="form-label small">Shipping &amp; insurance %</label><input type="number" id="shipPct" class="form-control" value="8" min="0"></div>
+            <div class="col-6"><label class="form-label small">Customs / taxes %</label><input type="number" id="dutyPct" class="form-control" value="20" min="0"></div>
+            <div class="col-12"><label class="form-label small">Other charges (₹)</label><input type="number" id="other" class="form-control" value="0" min="0"></div>
+          </div>
+        </form>
+        <hr>
+        <div class="d-flex justify-content-between"><span>Product value</span><span id="outValue"></span></div>
+        <div class="d-flex justify-content-between"><span>Shipping &amp; insurance</span><span id="outShip"></span></div>
+        <div class="d-flex justify-content-between"><span>Customs / taxes</span><span id="outCustoms"></span></div>
+        <div class="d-flex justify-content-between"><span>Other charges</span><span id="outOther"></span></div>
+        <div class="total-box d-flex justify-content-between fw-bold mt-3"><span>ESTIMATED TOTAL</span><span id="outTotal"></span></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+
+<footer class="site-footer py-4">
+  <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+    <div><strong>OPCP</strong> &ndash; Compare Globally. Calculate Locally.</div>
+    <div class="small">
+      <a href="categories.html">Categories</a> &middot;
+      <a href="login.html">Login</a> &middot;
+      <a href="../admin/admin.html">Admin</a>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../data/rates.js"></script>
+<script src="../js/calculator.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

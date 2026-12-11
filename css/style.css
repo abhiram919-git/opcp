@@ -1,0 +1,21 @@
+:root { --brand:#0f766e; --brand-dark:#0b5a54; --accent:#f59e0b; }
+body { background:#f8fafc; color:#1f2937; min-height:100vh; display:flex; flex-direction:column; }
+main { margin-bottom:3rem; }
+body > section:last-of-type { margin-bottom:3rem; }
+.brand { font-weight:700; color:var(--brand) !important; }
+.btn-brand { background:var(--brand); color:#fff; border:0; }
+.btn-brand:hover { background:var(--brand-dark); color:#fff; }
+.text-brand { color:var(--brand); }
+.hero { background:linear-gradient(135deg,#0f766e,#115e59); color:#fff; padding:70px 0; }
+.hero .tagline { color:var(--accent); font-weight:600; letter-spacing:.05em; }
+.country-chip { background:rgba(255,255,255,.15); border-radius:20px; padding:4px 14px; margin:0 4px; display:inline-block; }
+.card-hover { transition:transform .15s, box-shadow .15s; }
+.card-hover:hover { transform:translateY(-4px); box-shadow:0 8px 20px rgba(0,0,0,.1); }
+.product-emoji { font-size:3.2rem; }
+.step-number { width:46px; height:46px; border-radius:50%; background:var(--accent); color:#fff;
+  display:inline-flex; align-items:center; justify-content:center; font-weight:700; }
+.auth-card { max-width:440px; margin:50px auto; }
+.total-box { background:#ecfdf5; border:1px solid #a7f3d0; border-radius:8px; padding:14px; }
+.card-img-top { height:190px; object-fit:contain; background:#fff; padding:10px; }
+.site-footer { background:#0f172a; color:#cbd5e1; margin-top:auto; }
+.site-footer a { color:#fff; text-decoration:none; }

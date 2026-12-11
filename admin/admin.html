@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin | OPCP</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+  <div class="container">
+    <a class="navbar-brand brand" href="../index.html"><img src="../images/logo.svg" width="32" height="32" alt="" class="me-2">OPCP</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="../pages/categories.html">Categories</a></li>
+        <li class="nav-item"><a class="nav-link" href="../pages/login.html">Login</a></li>
+        <li class="nav-item ms-lg-2"><a class="btn btn-brand btn-sm" href="../pages/signup.html">Sign Up</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="container mt-4">
+  <h2>Admin &ndash; Manage listings</h2>
+  <p class="text-muted">Demo layout. Saving data needs the Node.js + MySQL backend (later phase).</p>
+  <div class="card p-3 mb-4">
+    <h5>Add a listing</h5>
+    <form class="row g-2">
+      <div class="col-md-3"><input class="form-control" placeholder="Product name"></div>
+      <div class="col-md-2"><input class="form-control" placeholder="Store"></div>
+      <div class="col-md-2"><select class="form-select"><option>India</option><option>UAE</option><option>USA</option></select></div>
+      <div class="col-md-2"><input type="number" class="form-control" placeholder="Price"></div>
+      <div class="col-md-1"><select class="form-select"><option>INR</option><option>AED</option><option>USD</option></select></div>
+      <div class="col-md-2 d-grid"><button type="button" class="btn btn-brand">Add</button></div>
+    </form>
+  </div>
+  <div class="table-responsive">
+    <table class="table table-bordered bg-white">
+      <thead class="table-light"><tr><th>Product</th><th>Store</th><th>Country</th><th>Price</th><th>Updated</th></tr></thead>
+      <tbody>
+        <tr><td>Wireless Headphones</td><td>Amazon</td><td>India</td><td>₹12,999</td><td>Sample</td></tr>
+        <tr><td>Wireless Headphones</td><td>Flipkart</td><td>India</td><td>₹12,499</td><td>Sample</td></tr>
+        <tr><td>Wireless Headphones</td><td>Noon</td><td>UAE</td><td>AED 400</td><td>Sample</td></tr>
+        <tr><td>Wireless Headphones</td><td>Amazon</td><td>USA</td><td>$120</td><td>Sample</td></tr>
+      </tbody>
+    </table>
+  </div>
+</main>
+
+
+<footer class="site-footer py-4">
+  <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+    <div><strong>OPCP</strong> &ndash; Compare Globally. Calculate Locally.</div>
+    <div class="small">
+      <a href="../pages/categories.html">Categories</a> &middot;
+      <a href="../pages/login.html">Login</a> &middot;
+      <a href="../admin/admin.html">Admin</a>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
